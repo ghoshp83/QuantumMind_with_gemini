@@ -1,0 +1,5 @@
+{
+  "name": "QuantumMind",
+  "description": "An AI-powered algorithm visualizer that transforms code into stunning 3D interactive visualizations with real-time explanations using the Gemini API.",
+  "requestFramePermissions": []
+}
